@@ -184,7 +184,6 @@ SUBSYSTEM_DEF(ticker)
 		// Make only one more attempt
 		if(world.time - 2 * wait > CONFIG_GET(number/lobby_countdown) SECONDS)
 			flash_clients()
-			delay_start = TRUE
 			var/active_admins = 0
 			for(var/client/admin_client in GLOB.admins)
 				if(!admin_client.is_afk() && check_client_rights(admin_client, R_SERVER, FALSE))
